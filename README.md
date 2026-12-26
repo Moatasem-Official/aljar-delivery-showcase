@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![App Store](https://img.shields.io/badge/App%20Store-Live-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6761579224)
+[![App Store](https://img.shields.io/badge/App%20Store-Live-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/aljar-l-aljar/id6761579224)
 [![Google Play](https://img.shields.io/badge/Google%20Play-Live-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar)
 [![Flutter](https://img.shields.io/badge/Flutter-Customer%20%2B%20Partner%20Apps-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
 [![Customer App](https://img.shields.io/badge/Customer%20App-v1.9.22%2B140-E65100?style=for-the-badge)](#multi-app-ecosystem)
@@ -20,8 +20,12 @@
 
 ## Live Store Releases
 
-- **Apple App Store (Customer App):** [Aljar L-Aljar on App Store](https://apps.apple.com/app/id6761579224)
+- **Apple App Store (Customer App):** [Aljar L-Aljar on App Store](https://apps.apple.com/app/aljar-l-aljar/id6761579224)
 - **Google Play Store (Customer App):** [Aljar L-Aljar on Google Play (`com.saudidelivery.aljarleljar`)](https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar)
+- **Production API &amp; Real-Time Infrastructure:**
+  - **API Base:** `https://api.aljarleljar.com` (REST: `https://api.aljarleljar.com/api/v1/`)
+  - **WebSocket Gateway:** `wss://api.aljarleljar.com/ws`
+  - **Customer Service Portal:** `https://cs.aljarleljar.com`
 - **Production Delivery:** Granted Google Play production access (May 2026) with ongoing multi-platform releases (`v1.9.22+140` Customer App · `v1.1.2+13` Admin/Restaurant/Driver Partner App).
 
 ---
@@ -94,9 +98,10 @@ flowchart LR
         ADM["Admin Module\nRestaurants · Drivers · Bank Transfers · Delivery Zones"]
     end
 
-    subgraph Realtime["Transport & Services"]
-        API["REST API (Dio)"]
-        WS["WebSockets (web_socket_channel)"]
+    subgraph Realtime["Transport & Services (api.aljarleljar.com)"]
+        API["REST API (Dio)\napi.aljarleljar.com/api/v1/"]
+        WS["WebSockets (web_socket_channel)\nwss://api.aljarleljar.com/ws"]
+        CS["Customer Service Portal\ncs.aljarleljar.com"]
         MAPS["Google Maps & Geolocator"]
         PAY["Paymob SDK + In-App Wallet"]
         OPS["FCM + Crashlytics + Shorebird OTA"]
@@ -104,6 +109,7 @@ flowchart LR
 
     CUST & REST & DRV & ADM --> API
     CUST & REST & DRV --> WS
+    ADM --> CS
     CUST & DRV --> MAPS
     CUST --> PAY
     Apps --> OPS
@@ -113,7 +119,7 @@ flowchart LR
 
 ## Core Engineering Highlights
 
-- **Real-Time WebSocket Order Tracking &amp; Live Maps:** Combined `web_socket_channel` event streams with `google_maps_flutter` and `geolocator`/`geocoding` so customers track driver progress and pin delivery locations accurately across Saudi neighborhoods.
+- **Real-Time WebSocket Order Tracking &amp; Live Maps:** Combined `web_socket_channel` event streams (`wss://api.aljarleljar.com/ws`) and `dio` REST calls (`https://api.aljarleljar.com/api/v1/`) with `google_maps_flutter` and `geolocator`/`geocoding` so customers track driver progress and pin delivery locations accurately across Saudi neighborhoods.
 - **Paymob Checkout, Customer Wallet &amp; Loyalty Engine:** Integrated `flutter_paymob_sdk` alongside an in-app wallet ledger and points-based loyalty system (`features/wallet`, `features/loyalty`).
 - **Role-Segmented Partner Super-App:** Designed a single maintainable codebase (`modules/admin`, `modules/restaurant`, `modules/driver`) sharing `core/` networking, theme, and auth while keeping each operational role strictly isolated.
 - **Thermal/PDF Receipt Printing &amp; Analytics:** Added `pdf` + `printing` order receipts and `fl_chart` revenue/delivery reporting for merchants and drivers.
@@ -137,4 +143,4 @@ flowchart LR
 ## Author
 
 **Moatasem Nagy** — Mobile Software Engineer (Flutter · Dart · iOS &amp; Android)  
-[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · `moatasemnagy3@gmail.com`
+[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · moatasemnagy3@gmail.com
