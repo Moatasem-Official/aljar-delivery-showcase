@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Aljar L-Aljar — Saudi Food Delivery Ecosystem">
+  <defs>
+    <clipPath id="aj-clip">
+      <rect x="12" y="12" width="1176" height="236" rx="16"/>
+    </clipPath>
+    <pattern id="aj-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363D" stroke-width="0.7" stroke-opacity="0.32"/>
+      <circle cx="0" cy="0" r="1" fill="#F97316" fill-opacity="0.2"/>
+    </pattern>
+    <radialGradient id="aj-glow-orange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#EA580C" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aj-glow-teal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#14B8A6" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aj-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#F97316" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#14B8A6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="aj-divider" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#14B8A6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="aj-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .aj-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+    .aj-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+
+  <rect width="1200" height="260" fill="#0D1117"/>
+  <rect x="12" y="12" width="1176" height="236" rx="16" fill="#161B22"/>
+
+  <g clip-path="url(#aj-clip)">
+    <rect x="12" y="12" width="1176" height="236" fill="url(#aj-grid)"/>
+    <ellipse cx="240" cy="70" rx="340" ry="180" fill="url(#aj-glow-orange)">
+      <animateTransform attributeName="transform" type="translate" values="-15,-8; 35,14; -15,-8" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="980" cy="175" rx="300" ry="170" fill="url(#aj-glow-teal)">
+      <animateTransform attributeName="transform" type="translate" values="12,10; -24,-10; 12,10" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <line x1="820" y1="12" x2="820" y2="248" stroke="#30363D" stroke-width="1" stroke-dasharray="4 6" stroke-opacity="0.55"/>
+    <rect x="-380" y="12" width="420" height="2.5" fill="url(#aj-shimmer)">
+      <animate attributeName="x" values="-400;1220" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="12" y="12" width="1176" height="236" rx="16" fill="none" stroke="#30363D" stroke-width="1.2"/>
+
+  <!-- Live Badge -->
+  <g>
+    <rect x="52" y="34" width="374" height="28" rx="14" fill="#0D1117" fill-opacity="0.88" stroke="#F97316" stroke-width="1" stroke-opacity="0.55"/>
+    <circle cx="72" cy="48" r="4" fill="none" stroke="#22C55E" stroke-width="1.5">
+      <animate attributeName="r" values="4;11;11" dur="2.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0;0" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="72" cy="48" r="4" fill="#22C55E" filter="url(#aj-blur)"/>
+    <text x="86" y="52" class="aj-mono" font-size="11" font-weight="700" letter-spacing="0.85" fill="#FDBA74">LIVE &amp; ONGOING · APP STORE &amp; GOOGLE PLAY</text>
+  </g>
+
+  <text x="52" y="106" class="aj-sans" font-size="42" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">Aljar L-Aljar</text>
+  <text x="52" y="138" class="aj-sans" font-size="18" font-weight="600" fill="#FB923C">Saudi Multi-App Food Delivery Ecosystem  ·  Customer &amp; Partner Suite</text>
+
+  <rect x="52" y="156" width="720" height="1" fill="url(#aj-divider)"/>
+
+  <g>
+    <rect x="52" y="174" width="150" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="68" cy="190" r="3.5" fill="#F97316"/>
+    <text x="80" y="194" class="aj-mono" font-size="11" font-weight="600" fill="#E2E8F0">Customer v1.9.22</text>
+
+    <rect x="214" y="174" width="144" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="230" cy="190" r="3.5" fill="#38BDF8"/>
+    <text x="242" y="194" class="aj-mono" font-size="11" font-weight="600" fill="#E2E8F0">Partner v1.1.2</text>
+
+    <rect x="370" y="174" width="160" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="386" cy="190" r="3.5" fill="#14B8A6"/>
+    <text x="398" y="194" class="aj-mono" font-size="11" font-weight="600" fill="#E2E8F0">WebSockets + Maps</text>
+
+    <rect x="542" y="174" width="150" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="558" cy="190" r="3.5" fill="#22C55E"/>
+    <text x="570" y="194" class="aj-mono" font-size="11" font-weight="600" fill="#E2E8F0">Paymob + Wallet</text>
+  </g>
+
+  <text x="52" y="230" class="aj-mono" font-size="10.5" fill="#64748B">// Clean Architecture + BLoC + GoRouter  ·  Thermal PDF Receipts  ·  Shorebird OTA + Crashlytics</text>
+
+  <!-- Right Side Ecosystem Card -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,3; 0,-4; 0,3" dur="4.8s" repeatCount="indefinite"/>
+    <rect x="854" y="34" width="302" height="192" rx="14" fill="#0D1117" fill-opacity="0.92" stroke="#F97316" stroke-width="1.1" stroke-opacity="0.45"/>
+    <text x="874" y="60" class="aj-mono" font-size="10.5" font-weight="700" fill="#FB923C">DISPATCH TELEMETRY</text>
+    <circle cx="1132" cy="56" r="3.5" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <rect x="874" y="74" width="262" height="34" rx="8" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="888" y="95" class="aj-mono" font-size="11" fill="#E2E8F0">Flutter Apps</text>
+    <text x="1122" y="95" text-anchor="end" class="aj-mono" font-size="11" font-weight="700" fill="#FB923C">2 Suites / 4 Roles</text>
+
+    <rect x="874" y="116" width="262" height="34" rx="8" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="888" y="137" class="aj-mono" font-size="11" fill="#E2E8F0">Realtime Engine</text>
+    <text x="1122" y="137" text-anchor="end" class="aj-mono" font-size="11" font-weight="700" fill="#14B8A6">WS + FCM</text>
+
+    <rect x="874" y="158" width="262" height="48" rx="8" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="888" y="177" class="aj-mono" font-size="10" fill="#94A3B8">LIVE ROUTE TRACKING</text>
+    <text x="1122" y="177" text-anchor="end" class="aj-mono" font-size="10" font-weight="700" fill="#22C55E">GOOGLE MAPS</text>
+    <rect x="888" y="187" width="234" height="6" rx="3" fill="#0D1117"/>
+    <rect x="888" y="187" width="170" height="6" rx="3" fill="#F97316">
+      <animate attributeName="width" values="95;234;95" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
