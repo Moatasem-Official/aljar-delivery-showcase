@@ -24,38 +24,29 @@
 
 - **Apple App Store (Customer App):** [Aljar L-Aljar on App Store](https://apps.apple.com/app/aljar-l-aljar/id6761579224)
 - **Google Play Store (Customer App):** [Aljar L-Aljar on Google Play (`com.saudidelivery.aljarleljar`)](https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar)
-- **Production API &amp; Real-Time Infrastructure:**
-  - **API Base:** `https://api.aljarleljar.com` (REST: `https://api.aljarleljar.com/api/v1/`)
-  - **WebSocket Gateway:** `wss://api.aljarleljar.com/ws`
-  - **Customer Service Portal:** `https://cs.aljarleljar.com`
+- **Production Backend &amp; Real-Time Architecture:** **Private REST API &amp; Real-Time WebSockets** (`Dio` REST client + `web_socket_channel` live order/dispatch sync + dedicated Customer Service Portal)
 - **Production Delivery:** Granted Google Play production access (May 2026) with ongoing multi-platform releases (`v1.9.22+140` Customer App · `v1.1.2+13` Admin/Restaurant/Driver Partner App).
 
 ---
 
-## Application Showcase &amp; Brand Overview
-
-<div align="center">
-  <img src="./screenshots/app-store/00-banner.png" alt="Aljar L-Aljar Store Feature Banner" width="100%" />
-</div>
-
-<br />
+## App Screenshots
 
 <details>
-<summary>View All High-Resolution Store Screens (9 Screens)</summary>
+<summary>View All 9 Store Screens</summary>
 
 <table>
   <tr>
-    <td align="center"><strong>01 · Splash Launch</strong><br /><img src="./screenshots/app-store/01-screen.png" alt="Screen 01 — Splash Launch" width="220" /></td>
-    <td align="center"><strong>02 · Restaurants Feed</strong><br /><img src="./screenshots/app-store/02-screen.png" alt="Screen 02 — Restaurants Feed" width="220" /></td>
-    <td align="center"><strong>03 · Menu &amp; Items</strong><br /><img src="./screenshots/app-store/03-screen.png" alt="Screen 03 — Menu &amp; Items" width="220" /></td>
+    <td align="center"><strong>01 · Splash</strong><br /><img src="./screenshots/app-store/01-screen.png" alt="Screen 01 — Splash" width="220" /></td>
+    <td align="center"><strong>02 · Home</strong><br /><img src="./screenshots/app-store/02-screen.png" alt="Screen 02 — Home" width="220" /></td>
+    <td align="center"><strong>03 · Menu</strong><br /><img src="./screenshots/app-store/03-screen.png" alt="Screen 03 — Menu" width="220" /></td>
   </tr>
   <tr>
     <td align="center"><strong>04 · Item Add-Ons</strong><br /><img src="./screenshots/app-store/04-screen.png" alt="Screen 04 — Item Add-Ons" width="220" /></td>
-    <td align="center"><strong>05 · Cart &amp; Checkout</strong><br /><img src="./screenshots/app-store/05-screen.png" alt="Screen 05 — Cart &amp; Checkout" width="220" /></td>
-    <td align="center"><strong>06 · Active Orders</strong><br /><img src="./screenshots/app-store/06-screen.png" alt="Screen 06 — Active Orders" width="220" /></td>
+    <td align="center"><strong>05 · Map Picker</strong><br /><img src="./screenshots/app-store/07-screen.png" alt="Screen 05 — Map Picker" width="220" /></td>
+    <td align="center"><strong>06 · Cart &amp; Checkout</strong><br /><img src="./screenshots/app-store/05-screen.png" alt="Screen 06 — Cart &amp; Checkout" width="220" /></td>
   </tr>
   <tr>
-    <td align="center"><strong>07 · Google Maps Pin</strong><br /><img src="./screenshots/app-store/07-screen.png" alt="Screen 07 — Google Maps Pin" width="220" /></td>
+    <td align="center"><strong>07 · Active Orders</strong><br /><img src="./screenshots/app-store/06-screen.png" alt="Screen 07 — Active Orders" width="220" /></td>
     <td align="center"><strong>08 · Order Timeline</strong><br /><img src="./screenshots/app-store/08-screen.png" alt="Screen 08 — Order Timeline" width="220" /></td>
     <td align="center"><strong>09 · Live Alerts</strong><br /><img src="./screenshots/app-store/09-screen.png" alt="Screen 09 — Live Alerts" width="220" /></td>
   </tr>
@@ -85,10 +76,10 @@ flowchart LR
         ADM["Admin Module\nRestaurants · Drivers · Bank Transfers · Delivery Zones"]
     end
 
-    subgraph Realtime["Transport & Services (api.aljarleljar.com)"]
-        API["REST API (Dio)\napi.aljarleljar.com/api/v1/"]
-        WS["WebSockets (web_socket_channel)\nwss://api.aljarleljar.com/ws"]
-        CS["Customer Service Portal\ncs.aljarleljar.com"]
+    subgraph Realtime["Private REST API & Real-Time WebSockets"]
+        API["Private REST API (Dio)\nOrder, Menu & Dispatch Endpoints"]
+        WS["Real-Time WebSockets\n(web_socket_channel)"]
+        CS["Customer Service Portal\nSupport & Dispute Workflows"]
         MAPS["Google Maps & Geolocator"]
         PAY["Paymob SDK + In-App Wallet"]
         OPS["FCM + Crashlytics + Shorebird OTA"]
@@ -106,7 +97,7 @@ flowchart LR
 
 ## Core Engineering Highlights
 
-- **Real-Time WebSocket Order Tracking &amp; Live Maps:** Combined `web_socket_channel` event streams (`wss://api.aljarleljar.com/ws`) and `dio` REST calls (`https://api.aljarleljar.com/api/v1/`) with `google_maps_flutter` and `geolocator`/`geocoding` so customers track driver progress and pin delivery locations accurately across Saudi neighborhoods.
+- **Real-Time WebSocket Order Tracking &amp; Live Maps:** Combined **Private REST API &amp; Real-Time WebSockets** (`web_socket_channel` event streams and `dio` REST calls) with `google_maps_flutter` and `geolocator`/`geocoding` so customers track driver progress and pin delivery locations accurately across Saudi neighborhoods.
 - **Paymob Checkout, Customer Wallet &amp; Loyalty Engine:** Integrated `flutter_paymob_sdk` alongside an in-app wallet ledger and points-based loyalty system (`features/wallet`, `features/loyalty`).
 - **Role-Segmented Partner Super-App:** Designed a single maintainable codebase (`modules/admin`, `modules/restaurant`, `modules/driver`) sharing `core/` networking, theme, and auth while keeping each operational role strictly isolated.
 - **Thermal/PDF Receipt Printing &amp; Analytics:** Added `pdf` + `printing` order receipts and `fl_chart` revenue/delivery reporting for merchants and drivers.
