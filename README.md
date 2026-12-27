@@ -23,7 +23,7 @@
 ## Live Store Releases
 
 - **Apple App Store (Customer App):** [Aljar L-Aljar on App Store](https://apps.apple.com/app/aljar-l-aljar/id6761579224)
-- **Google Play Store (Customer App):** [Aljar L-Aljar on Google Play (`com.saudidelivery.aljarleljar`)](https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar)
+- **Google Play Store (Customer App):** [Aljar L-Aljar on Google Play](https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar)
 - **Production Backend &amp; Real-Time Architecture:** **Private REST API &amp; Real-Time WebSockets** (`Dio` REST client + `web_socket_channel` live order/dispatch sync + dedicated Customer Service Portal)
 - **Production Delivery:** Granted Google Play production access (May 2026) with ongoing multi-platform releases (`v1.9.22+140` Customer App · `v1.1.2+13` Admin/Restaurant/Driver Partner App).
 
