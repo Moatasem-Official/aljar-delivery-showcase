@@ -78,21 +78,21 @@
   <rect x="52" y="156" width="720" height="1" fill="url(#aj-divider)"/>
 
   <g>
-    <rect x="52" y="174" width="150" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <rect x="52" y="174" width="160" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
     <circle cx="68" cy="190" r="3.5" fill="#F97316"/>
     <text x="80" y="194" class="aj-mono" font-size="11" font-weight="600" fill="#E2E8F0">Customer v1.9.22</text>
 
-    <rect x="214" y="174" width="144" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
-    <circle cx="230" cy="190" r="3.5" fill="#38BDF8"/>
-    <text x="242" y="194" class="aj-mono" font-size="11" font-weight="600" fill="#E2E8F0">Partner v1.1.2</text>
+    <rect x="224" y="174" width="148" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="240" cy="190" r="3.5" fill="#38BDF8"/>
+    <text x="252" y="194" class="aj-mono" font-size="11" font-weight="600" fill="#E2E8F0">Partner v1.1.2</text>
 
-    <rect x="370" y="174" width="160" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
-    <circle cx="386" cy="190" r="3.5" fill="#14B8A6"/>
-    <text x="398" y="194" class="aj-mono" font-size="11" font-weight="600" fill="#E2E8F0">WebSockets + Maps</text>
+    <rect x="384" y="174" width="168" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="400" cy="190" r="3.5" fill="#14B8A6"/>
+    <text x="412" y="194" class="aj-mono" font-size="11" font-weight="600" fill="#E2E8F0">WebSockets + Maps</text>
 
-    <rect x="542" y="174" width="150" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
-    <circle cx="558" cy="190" r="3.5" fill="#22C55E"/>
-    <text x="570" y="194" class="aj-mono" font-size="11" font-weight="600" fill="#E2E8F0">Paymob + Wallet</text>
+    <rect x="564" y="174" width="154" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="580" cy="190" r="3.5" fill="#22C55E"/>
+    <text x="592" y="194" class="aj-mono" font-size="11" font-weight="600" fill="#E2E8F0">Paymob + Wallet</text>
   </g>
 
   <text x="52" y="230" class="aj-mono" font-size="10.5" fill="#64748B">// Clean Architecture + BLoC + GoRouter  ·  Thermal PDF Receipts  ·  Shorebird OTA + Crashlytics</text>

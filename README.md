@@ -1,5 +1,7 @@
 <div align="center">
   <img src="./assets/banner.svg" alt="Aljar L-Aljar — Saudi Multi-App Food Delivery Ecosystem" width="100%" />
+  <br /><br />
+  <img src="./assets/logo.png" alt="Aljar L-Aljar Official App Logo" width="140" />
 </div>
 
 <br />
@@ -30,49 +32,34 @@
 
 ---
 
-## Featured Store &amp; App Screens
+## Application Showcase &amp; Brand Overview
 
 <div align="center">
-  <img src="./screenshots/app-store/00-banner.png" alt="Aljar L-Aljar Store Feature Banner" width="88%" />
+  <img src="./screenshots/app-store/00-banner.png" alt="Aljar L-Aljar Store Feature Banner" width="100%" />
 </div>
 
 <br />
 
-| Splash &amp; Localization | Restaurants &amp; Cafes | Menu &amp; Categories |
-| :---: | :---: | :---: |
-| <img src="./screenshots/app-store/01-screen.png" alt="Splash Screen" width="220" /> | <img src="./screenshots/app-store/02-screen.png" alt="Restaurants Feed" width="220" /> | <img src="./screenshots/app-store/03-screen.png" alt="Menu Categories" width="220" /> |
-
-| Cart &amp; Promo Checkout | Google Maps Address Pinning | Live Order Status Timeline |
-| :---: | :---: | :---: |
-| <img src="./screenshots/app-store/05-screen.png" alt="Cart and Checkout" width="220" /> | <img src="./screenshots/app-store/07-screen.png" alt="Google Maps Pinning" width="220" /> | <img src="./screenshots/app-store/08-screen.png" alt="Live Order Timeline" width="220" /> |
-
 <details>
-<summary>View All 10 High-Resolution Store Captures</summary>
+<summary>View All High-Resolution Store Screens (9 Screens)</summary>
 
-| 00 · Store Feature Banner |
-| :---: |
-| <img src="./screenshots/app-store/00-banner.png" alt="Store Feature Banner" width="520" /> |
-
-| 01 · Splash Launch | 02 · Restaurants Feed | 03 · Menu &amp; Items | 04 · Item Add-Ons | 05 · Cart &amp; Checkout |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="./screenshots/app-store/01-screen.png" alt="Screen 01" width="160" /> | <img src="./screenshots/app-store/02-screen.png" alt="Screen 02" width="160" /> | <img src="./screenshots/app-store/03-screen.png" alt="Screen 03" width="160" /> | <img src="./screenshots/app-store/04-screen.png" alt="Screen 04" width="160" /> | <img src="./screenshots/app-store/05-screen.png" alt="Screen 05" width="160" /> |
-
-| 06 · Active Orders | 07 · Google Maps Pin | 08 · Order Timeline | 09 · Live Alerts |
-| :---: | :---: | :---: | :---: |
-| <img src="./screenshots/app-store/06-screen.png" alt="Screen 06" width="160" /> | <img src="./screenshots/app-store/07-screen.png" alt="Screen 07" width="160" /> | <img src="./screenshots/app-store/08-screen.png" alt="Screen 08" width="160" /> | <img src="./screenshots/app-store/09-screen.png" alt="Screen 09" width="160" /> |
-
-</details>
-
-<details>
-<summary>View All 6 Storefront Marketing &amp; Onboarding Mockups</summary>
-
-| 01 · App Overview | 02 · Smart Onboarding | 03 · Dining Discovery |
-| :---: | :---: | :---: |
-| <img src="./screenshots/promo/01-splash.png" alt="Promo 01" width="210" /> | <img src="./screenshots/promo/02-onboarding.png" alt="Promo 02" width="210" /> | <img src="./screenshots/promo/03-restaurants.png" alt="Promo 03" width="210" /> |
-
-| 04 · Offers &amp; Push Alerts | 05 · Delivery Coverage | 06 · Live Dispatch Tracking |
-| :---: | :---: | :---: |
-| <img src="./screenshots/promo/04-notifications.png" alt="Promo 04" width="210" /> | <img src="./screenshots/promo/05-delivery-map.png" alt="Promo 05" width="210" /> | <img src="./screenshots/promo/06-live-tracking.png" alt="Promo 06" width="210" /> |
+<table>
+  <tr>
+    <td align="center"><strong>01 · Splash Launch</strong><br /><img src="./screenshots/app-store/01-screen.png" alt="Screen 01 — Splash Launch" width="220" /></td>
+    <td align="center"><strong>02 · Restaurants Feed</strong><br /><img src="./screenshots/app-store/02-screen.png" alt="Screen 02 — Restaurants Feed" width="220" /></td>
+    <td align="center"><strong>03 · Menu &amp; Items</strong><br /><img src="./screenshots/app-store/03-screen.png" alt="Screen 03 — Menu &amp; Items" width="220" /></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>04 · Item Add-Ons</strong><br /><img src="./screenshots/app-store/04-screen.png" alt="Screen 04 — Item Add-Ons" width="220" /></td>
+    <td align="center"><strong>05 · Cart &amp; Checkout</strong><br /><img src="./screenshots/app-store/05-screen.png" alt="Screen 05 — Cart &amp; Checkout" width="220" /></td>
+    <td align="center"><strong>06 · Active Orders</strong><br /><img src="./screenshots/app-store/06-screen.png" alt="Screen 06 — Active Orders" width="220" /></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>07 · Google Maps Pin</strong><br /><img src="./screenshots/app-store/07-screen.png" alt="Screen 07 — Google Maps Pin" width="220" /></td>
+    <td align="center"><strong>08 · Order Timeline</strong><br /><img src="./screenshots/app-store/08-screen.png" alt="Screen 08 — Order Timeline" width="220" /></td>
+    <td align="center"><strong>09 · Live Alerts</strong><br /><img src="./screenshots/app-store/09-screen.png" alt="Screen 09 — Live Alerts" width="220" /></td>
+  </tr>
+</table>
 
 </details>
 
@@ -143,4 +130,4 @@ flowchart LR
 ## Author
 
 **Moatasem Nagy** — Mobile Software Engineer (Flutter · Dart · iOS &amp; Android)  
-[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · moatasemnagy3@gmail.com
+[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · [moatasemnagy3@gmail.com](mailto:moatasemnagy3@gmail.com)

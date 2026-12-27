@@ -92,8 +92,8 @@
   <text x="52" y="142" class="aje-mono" font-size="11" fill="#94A3B8">v1.9.22+140 (10 Modules)</text>
   <text x="52" y="160" class="aje-mono" font-size="11" fill="#94A3B8">Cart · Wallet · Loyalty</text>
   <text x="52" y="178" class="aje-mono" font-size="11" fill="#94A3B8">Saudi OTP + Social Auth</text>
-  <rect x="52" y="192" width="160" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <text x="61" y="205" class="aje-mono" font-size="9.5" fill="#FDBA74">App Store &amp; Google Play</text>
+  <rect x="52" y="192" width="178" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="66" y="205" class="aje-mono" font-size="9.5" fill="#FDBA74">App Store &amp; Google Play</text>
 
   <!-- Node 2: Partner Super-App -->
   <rect x="332" y="66" width="240" height="156" rx="12" fill="#0D1117" stroke="#38BDF8" stroke-width="1.1" stroke-opacity="0.5"/>
@@ -103,8 +103,8 @@
   <text x="348" y="142" class="aje-mono" font-size="11" fill="#94A3B8">Admin · Restaurant · Driver</text>
   <text x="348" y="160" class="aje-mono" font-size="11" fill="#94A3B8">GoRouter Role Isolation</text>
   <text x="348" y="178" class="aje-mono" font-size="11" fill="#94A3B8">PDF Receipts + fl_chart</text>
-  <rect x="348" y="192" width="150" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <text x="357" y="205" class="aje-mono" font-size="9.5" fill="#7DD3FC">v1.1.2+13 · Shared Core</text>
+  <rect x="348" y="192" width="178" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="362" y="205" class="aje-mono" font-size="9.5" fill="#7DD3FC">v1.1.2+13 · Shared Core</text>
 
   <!-- Node 3: Realtime & Maps -->
   <rect x="628" y="66" width="240" height="156" rx="12" fill="#0D1117" stroke="#14B8A6" stroke-width="1.1" stroke-opacity="0.5"/>
@@ -114,8 +114,8 @@
   <text x="644" y="142" class="aje-mono" font-size="11" fill="#94A3B8">web_socket_channel Sync</text>
   <text x="644" y="160" class="aje-mono" font-size="11" fill="#94A3B8">Google Maps + Geolocator</text>
   <text x="644" y="178" class="aje-mono" font-size="11" fill="#94A3B8">Dio REST + Zone Pricing</text>
-  <rect x="644" y="192" width="166" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <text x="653" y="205" class="aje-mono" font-size="9.5" fill="#5EEAD4">Sub-Second Order Dispatch</text>
+  <rect x="644" y="192" width="192" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="658" y="205" class="aje-mono" font-size="9.5" fill="#5EEAD4">Sub-Second Order Dispatch</text>
 
   <!-- Node 4: Payments & Release Ops -->
   <rect x="924" y="66" width="240" height="156" rx="12" fill="#0D1117" stroke="#22C55E" stroke-width="1.1" stroke-opacity="0.5"/>
@@ -125,6 +125,6 @@
   <text x="940" y="142" class="aje-mono" font-size="11" fill="#94A3B8">flutter_paymob_sdk + COD</text>
   <text x="940" y="160" class="aje-mono" font-size="11" fill="#94A3B8">FCM + Crashlytics Alerts</text>
   <text x="940" y="178" class="aje-mono" font-size="11" fill="#94A3B8">Shorebird OTA + Upgrader</text>
-  <rect x="940" y="192" width="162" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <text x="949" y="205" class="aje-mono" font-size="9.5" fill="#4ADE80">Continuous Store Ops</text>
+  <rect x="940" y="192" width="166" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="954" y="205" class="aje-mono" font-size="9.5" fill="#4ADE80">Continuous Store Ops</text>
 </svg>
