@@ -16,7 +16,8 @@
 
 </div>
 
-> **Commercial NDA Notice:** Proprietary client source code, database schemas, and production credentials remain private under NDA. This public case study documents the multi-app Flutter ecosystem, real-time WebSocket tracking pipeline, and live App Store &amp; Google Play releases for **Aljar L-Aljar**.
+> **Why This Is a `-showcase` Repository (Source Code Private):** To protect client IP, NDA commitments, proprietary backend endpoints, database schemas, and live commercial payment keys, the production **Aljar L-Aljar** Customer, Partner, and Backend repositories remain **Private**. This public showcase documents the multi-app Flutter ecosystem, real-time WebSocket tracking pipeline, and 9 verified store screens backed by live **Apple App Store** and **Google Play** releases.  
+> **Explore More:** [GitHub Portfolio](https://github.com/Moatasem-Official) · [West Story Showcase](https://github.com/Moatasem-Official/west-story-showcase) · [EduEye Showcase](https://github.com/Moatasem-Official/edueye-smart-school-showcase) · [Open-Source Clean BLoC Blueprint (Full Code)](https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint)
 
 ---
 
